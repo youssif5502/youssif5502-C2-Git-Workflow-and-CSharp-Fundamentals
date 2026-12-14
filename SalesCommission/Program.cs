@@ -13,7 +13,7 @@ if (isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
-
+    decimal targetAchievement = (netSales / monthlyTarget) * 100m;
     // ========== REPORT ==========
     Console.WriteLine(employeeName);
     Console.WriteLine(netSales);
