@@ -64,8 +64,9 @@ if (isValid)
     }
     decimal finalCommission = originalCommission - commissionDeduction;
     // ========== REPORT ==========
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
+    Console.WriteLine("SALES REPORT");
+    Console.WriteLine($"{"Employee Name",-20} : {employeeName}");
+    Console.WriteLine($"{"Basic Salary",-20} : {basicSalary:N2} EGP");
 }
 else
 {
