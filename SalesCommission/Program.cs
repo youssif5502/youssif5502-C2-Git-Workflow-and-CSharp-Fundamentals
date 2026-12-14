@@ -67,6 +67,11 @@ if (isValid)
     Console.WriteLine("SALES REPORT");
     Console.WriteLine($"{"Employee Name",-20} : {employeeName}");
     Console.WriteLine($"{"Basic Salary",-20} : {basicSalary:N2} EGP");
+    Console.WriteLine($"{"Gross Sales",-20} : {grossSales:N2} EGP");
+    Console.WriteLine($"{"Returned Products",-20} : {returnedProducts:N2} EGP");
+    Console.WriteLine($"{"Net Sales",-20} : {netSales:N2} EGP");
+    Console.WriteLine($"{"Monthly Target",-20} : {monthlyTarget:N2} EGP");
+    Console.WriteLine($"{"Target Achievement",-20} : {targetAchievement:N2}%");
 }
 else
 {
