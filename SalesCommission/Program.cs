@@ -73,7 +73,7 @@ if (isValid)
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
     // ========== REPORT ==========
-    Console.WriteLine("SALES REPORT");
+    Console.WriteLine("SALES COMMISSION REPORT");
     Console.WriteLine($"{"Employee Name",-20} : {employeeName}");
     Console.WriteLine($"{"Basic Salary",-20} : {basicSalary:N2} EGP");
     Console.WriteLine($"{"Gross Sales",-20} : {grossSales:N2} EGP");
