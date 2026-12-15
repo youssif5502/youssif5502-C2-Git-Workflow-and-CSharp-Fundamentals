@@ -88,6 +88,20 @@ if (isValid)
     Console.WriteLine($"{"Final Commission",-20} : {finalCommission:N2} EGP");
     Console.WriteLine($"{"Performance Bonus",-20} : {performanceBonus:N2} EGP");
     Console.WriteLine($"{"Final Compensation",-20} : {finalCompensation:N2} EGP");
+    string performanceStatus = "Needs Improvement";
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    Console.WriteLine($"{"Performance Status",-20} : {performanceStatus}");
 }
 else
 {
