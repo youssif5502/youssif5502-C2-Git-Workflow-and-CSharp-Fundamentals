@@ -66,6 +66,12 @@ if (isValid)
         commissionDeduction = originalCommission * 0.50m;
     }
     decimal finalCommission = originalCommission - commissionDeduction;
+    decimal performanceBonus = 0m;
+    if (targetAchievement >= 150m && returnRate <= 5m)
+    {
+        performanceBonus = 2000m;
+    }
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
     // ========== REPORT ==========
     Console.WriteLine("SALES REPORT");
     Console.WriteLine($"{"Employee Name",-20} : {employeeName}");
@@ -80,6 +86,8 @@ if (isValid)
     Console.WriteLine($"{"Original Commission",-20} : {originalCommission:N2} EGP");
     Console.WriteLine($"{"Commission Deduction",-20} : {commissionDeduction:N2} EGP");
     Console.WriteLine($"{"Final Commission",-20} : {finalCommission:N2} EGP");
+    Console.WriteLine($"{"Performance Bonus",-20} : {performanceBonus:N2} EGP");
+    Console.WriteLine($"{"Final Compensation",-20} : {finalCompensation:N2} EGP");
 }
 else
 {
