@@ -1,28 +1,22 @@
-# sales commission calculator
+# Sales Commission Calculator
 
-this is a simple C# console project for calculating a sales employee monthly salary and commission
+Simple C# console app that calculates a sales employee's monthly compensation using employee data stored in variables inside the program.
 
-## what the program does
+## What it does
 
-the program asks for the employee name basic salary gross sales returned products and monthly target first it checks that the numbers are valid no negative numbers returns are not more than sales and target is greater than zero
+First it checks the values stored in the variables (no negative values for salary, sales, or returns, returns cannot be more than gross sales, and monthly target must be greater than zero).
 
-after that it calculates
-- net sales and target achievement percentage
-- commission rate 8% 5% 2% or 0% based on target achievement
-- a 50% deduction from the commission if returns are over 10%
-- a 2000 EGP bonus if target achievement is 150% or more and returns are 5% or less
-- final total compensation and performance status
+If the values are valid, it calculates:
+- Net sales and target achievement percentage
+- Commission rate (8% for >= 150%, 5% for >= 100%, 2% for >= 50%, 0% below 50%)
+- A 50% deduction on the commission if the return rate is over 10%
+- A 2,000 EGP bonus if target achievement is >= 150% and return rate is <= 5%
+- Final total compensation and performance status
 
-## git tasks i practiced
+## How to run
 
-- made separate commits for validation calculations and the final report
-- fixed a merge conflict in Program.cs between two header branches
-- used git cherry-pick to add the performance status feature
-- used git revert to undo a temporary bonus change
-- practiced git restore git reset and recovered a commit using git reflog
+From the root folder of the repo, run:
 
-## evidence
-
-screenshots are in the Evidence folder
-- merge-conflict.png
-- reflog-recovery.png1
+```bash
+dotnet run --project SalesCommission
+```

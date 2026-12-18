@@ -73,7 +73,9 @@ if (isValid)
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
     // ========== REPORT ==========
+    Console.WriteLine("========================================");
     Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
+    Console.WriteLine("========================================");
     Console.WriteLine($"{"Employee Name",-20} : {employeeName}");
     Console.WriteLine($"{"Basic Salary",-20} : {basicSalary:N2} EGP");
     Console.WriteLine($"{"Gross Sales",-20} : {grossSales:N2} EGP");
@@ -82,11 +84,13 @@ if (isValid)
     Console.WriteLine($"{"Monthly Target",-20} : {monthlyTarget:N2} EGP");
     Console.WriteLine($"{"Target Achievement",-20} : {targetAchievement:N2}%");
     Console.WriteLine($"{"Return Rate",-20} : {returnRate:N2}%");
+    Console.WriteLine("----------------------------------------");
     Console.WriteLine($"{"Commission Rate",-20} : {commissionRate * 100:0}%");
     Console.WriteLine($"{"Original Commission",-20} : {originalCommission:N2} EGP");
     Console.WriteLine($"{"Commission Deduction",-20} : {commissionDeduction:N2} EGP");
     Console.WriteLine($"{"Final Commission",-20} : {finalCommission:N2} EGP");
     Console.WriteLine($"{"Performance Bonus",-20} : {performanceBonus:N2} EGP");
+    Console.WriteLine("----------------------------------------");
     Console.WriteLine($"{"Final Compensation",-20} : {finalCompensation:N2} EGP");
     string performanceStatus = "Needs Improvement";
     if (targetAchievement >= 150m)
@@ -102,6 +106,7 @@ if (isValid)
         performanceStatus = "Below Target";
     }
     Console.WriteLine($"{"Performance Status",-20} : {performanceStatus}");
+    Console.WriteLine("========================================");
 }
 else
 {
